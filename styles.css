@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(136, 196, 196);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: pink;
+    text-shadow: 2px 2px gray;
+}
+img{
+    max-width: 50%;
+    border:3px  solid darkgreen;
+    padding:10px;
+    background-color: lightseagreen;
+}
+
+a{
+    color:yellow;
+    text-decoration: none;
+}
+a:hover{
+    color:rgb(145, 44, 121);
+    text-decoration: underline;
+}
+
+table{
+    width: 60%;
+    background-color: rgb(139, 139, 121);
+    margin: 40px;  
+    border-collapse: collapse;
+
+} 
+th, td{
+   
+
+
+} 
+
+   
